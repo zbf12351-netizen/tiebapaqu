@@ -1,0 +1,5 @@
+# 微博超话爬虫依赖
+selenium>=4.6.0
+requests>=2.28.0
+openpyxl>=3.0.0
+urllib3>=1.26.0
